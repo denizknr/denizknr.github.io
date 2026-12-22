@@ -30,6 +30,9 @@
     <script src="https://cdnjs.cloudflare.com/ajax/libs/FileSaver.js/2.0.5/FileSaver.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
     <link rel="stylesheet" href="modules/qualityHub.css?v=quality-layout-fix-20260910">
+    <!-- Tasarım sistemi: token'lar + profesyonel bileşen katmanı (en son yüklenir) -->
+    <link rel="stylesheet" href="design-system/deniz-kanar/tokens.css?v=pro-1">
+    <link rel="stylesheet" href="pro.css?v=pro-1">
 </head>
 <body>
     <!-- Navbar -->
@@ -44,12 +47,19 @@
                     <li><a href="#anasayfa" class="nav-link active">Anasayfa</a></li>
                     <li><a href="#hakkimda" class="nav-link">Hakkımda</a></li>
                     <li><a href="#yetenekler" class="nav-link">Yetkinlikler</a></li>
-                    <li><a href="#deneyim" class="nav-link">Deneyim & Eğitim</a></li>
+                    <li><a href="#deneyim" class="nav-link">Deneyim</a></li>
                     <li><a href="#projeler" class="nav-link">Projeler</a></li>
-                    <li><a href="#kalite-merkezi" class="nav-link"><i class="fa-solid fa-gauge-high"></i> Kalite Merkezi</a></li>
-                    <li><a href="#krimp-araci" class="nav-link">Krimp Aracı</a></li>
-                    <li><a href="#proses-kontrol" class="nav-link">Proses Kontrolü</a></li>
-                    <li><a href="#dogrulama-araci" class="nav-link">Doğrulama Formu</a></li>
+                    <li class="nav-dropdown">
+                        <button type="button" class="nav-dropdown-toggle" aria-haspopup="true" aria-expanded="false">
+                            Araçlar <i class="fa-solid fa-chevron-down"></i>
+                        </button>
+                        <ul class="nav-submenu">
+                            <li><a href="#kalite-merkezi" class="nav-link"><i class="fa-solid fa-gauge-high"></i> Kalite Merkezi</a></li>
+                            <li><a href="#krimp-araci" class="nav-link"><i class="fa-solid fa-microchip"></i> Krimp Aracı</a></li>
+                            <li><a href="#proses-kontrol" class="nav-link"><i class="fa-solid fa-list-check"></i> Proses Kontrolü</a></li>
+                            <li><a href="#dogrulama-araci" class="nav-link"><i class="fa-solid fa-clipboard-check"></i> Doğrulama Formu</a></li>
+                        </ul>
+                    </li>
                     <li><a href="#iletisim" class="nav-link">İletişim</a></li>
                 </ul>
             </div>
@@ -79,20 +89,17 @@
                     <i class="fa-solid fa-certificate"></i> Kalite Güvence & Proses Kalite Uzmanı | Yalın Üretim & Kaizen
                 </p>
                 <p class="hero-subtitle">
-                    11 yıllık endüstriyel üretim tecrübesiyle <strong>5S, Kaizen, Global 8D Problem Çözme, PFMEA ve DÖF/CAPA</strong> metodolojilerini sahada aktif uyguluyor; kablo ürün ağaçları (BOM), IPC-A-620 montaj denetimi, ISO standartları ve SAP / ERPNext sistemleri üzerinden sıfır hata ve veriye dayalı sürekli iyileştirme sağlıyorum.
+                    11 yıllık üretim tecrübesiyle <strong>5S, Kaizen, 8D, PFMEA ve DÖF/CAPA</strong> yöntemlerini sahada uyguluyorum. Kablo ürün ağaçları (BOM), IPC-A-620 montaj denetimi ve SAP / ERPNext üzerinden veriye dayalı sürekli iyileştirme sağlıyorum.
                 </p>
                 <div class="hero-buttons">
-                    <a href="#hakkimda" class="btn btn-primary">
-                        <i class="fa-solid fa-user-tie"></i> Özgeçmişi İncele
-                    </a>
-                    <a href="#kalite-merkezi" class="btn btn-outline" style="border-color: var(--accent); color: var(--accent);">
+                    <a href="#kalite-merkezi" class="btn btn-primary">
                         <i class="fa-solid fa-gauge-high"></i> Kalite Yönetim Merkezi
                     </a>
-                    <a href="#krimp-araci" class="btn btn-outline">
-                        <i class="fa-solid fa-microchip"></i> Krimp & Kalite Araçları
+                    <a href="#hakkimda" class="btn btn-outline">
+                        <i class="fa-solid fa-user-tie"></i> Özgeçmişi İncele
                     </a>
-                    <a href="#iletisim" class="btn btn-outline">
-                        <i class="fa-regular fa-paper-plane"></i> İletişime Geç
+                    <a href="#iletisim" class="hero-link">
+                        İletişime geç <i class="fa-solid fa-arrow-right"></i>
                     </a>
                 </div>
                 <div class="hero-socials">
@@ -2628,6 +2635,7 @@
 
     <script src="krimpData.js"></script>
     <script src="script.js"></script>
+    <script src="pro.js?v=pro-1"></script>
     <!-- Kalite Yönetim Merkezi Modülleri -->
     <script src="modules/exportHelper.js"></script>
     <script src="modules/qualityHub.js"></script>

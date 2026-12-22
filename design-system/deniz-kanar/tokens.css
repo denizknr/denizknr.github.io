@@ -1,0 +1,91 @@
+/* ==========================================================================
+   Deniz Kanar — Design tokens (tek kaynak)
+   Bu dosya sitenin tüm renk, tipografi, boşluk, yarıçap ve gölge kararlarını
+   tutar. style.css'teki eski değişken adları (--bg-primary, --primary ...)
+   buradaki token'lara bağlanır; araç bölümleri otomatik uyum sağlar.
+   ========================================================================== */
+:root {
+    /* Tipografi */
+    --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+    --fs-xs: 0.78rem;
+    --fs-sm: 0.9rem;
+    --fs-base: 1rem;
+    --fs-lg: 1.125rem;
+    --fs-h3: 1.2rem;
+    --fs-h2: clamp(1.75rem, 3.2vw, 2.25rem);
+    --fs-h1: clamp(2.4rem, 5.4vw, 4rem);
+
+    /* Boşluk ölçeği (4px tabanlı) */
+    --space-1: 4px;  --space-2: 8px;  --space-3: 12px; --space-4: 16px;
+    --space-5: 24px; --space-6: 32px; --space-7: 48px; --space-8: 72px; --space-9: 104px;
+
+    /* Şekil */
+    --radius-sm: 8px;
+    --radius-md: 12px;
+    --radius-lg: 18px;
+    --radius-pill: 999px;
+
+    /* Hareket */
+    --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+    --dur-fast: 150ms;
+    --dur: 240ms;
+
+    /* Marka: çelik mavisi (birincil), kehribar (yalnızca vurgu) */
+    --brand-500: #3b82f6;
+    --brand-600: #2563eb;
+    --brand-700: #1d4ed8;
+    --accent-500: #f59e0b;
+    --success-500: #10b981;
+    --danger-500: #ef4444;
+}
+
+/* Açık tema */
+:root,
+[data-theme="light"] {
+    --bg-primary: #f6f8fb;
+    --bg-secondary: #eef2f7;
+    --bg-card: #ffffff;
+    --bg-card-hover: #f1f5f9;
+    --bg-tag: #e6edf6;
+    --border-color: #dbe3ee;
+    --border-hover: #b6c4d6;
+    --text-primary: #0b1220;
+    --text-secondary: #38465a;
+    --text-muted: #5b6b80;
+    --primary: var(--brand-700);
+    --primary-light: var(--brand-500);
+    --primary-gradient: linear-gradient(135deg, #1d4ed8 0%, #3b82f6 100%);
+    --accent: #b45309;
+    --navbar-bg: rgba(246, 248, 251, 0.82);
+    --shadow-sm: 0 1px 2px rgba(11, 18, 32, 0.06);
+    --shadow-md: 0 6px 16px -6px rgba(11, 18, 32, 0.12);
+    --shadow-lg: 0 18px 40px -16px rgba(11, 18, 32, 0.18);
+    --shadow-xl: 0 28px 60px -24px rgba(11, 18, 32, 0.22);
+    --ring: rgba(37, 99, 235, 0.45);
+    --glow: rgba(59, 130, 246, 0.10);
+}
+
+/* Koyu tema (varsayılan) */
+[data-theme="dark"] {
+    --bg-primary: #0a1020;
+    --bg-secondary: #0e1730;
+    --bg-card: #111b33;
+    --bg-card-hover: #16233f;
+    --bg-tag: #172544;
+    --border-color: rgba(148, 163, 184, 0.16);
+    --border-hover: rgba(148, 163, 184, 0.34);
+    --text-primary: #f1f5f9;
+    --text-secondary: #cbd5e1;
+    --text-muted: #8da0b8;
+    --primary: #6aa3ff;
+    --primary-light: #8bb8ff;
+    --primary-gradient: linear-gradient(135deg, #7db0ff 0%, #3b82f6 100%);
+    --accent: #fbbf24;
+    --navbar-bg: rgba(10, 16, 32, 0.78);
+    --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.4);
+    --shadow-md: 0 8px 20px -8px rgba(0, 0, 0, 0.55);
+    --shadow-lg: 0 22px 44px -18px rgba(0, 0, 0, 0.6);
+    --shadow-xl: 0 32px 64px -24px rgba(0, 0, 0, 0.65);
+    --ring: rgba(139, 184, 255, 0.6);
+    --glow: rgba(59, 130, 246, 0.16);
+}
