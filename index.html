@@ -49,6 +49,7 @@
                     <li><a href="#yetenekler" class="nav-link">Yetkinlikler</a></li>
                     <li><a href="#deneyim" class="nav-link">Deneyim</a></li>
                     <li><a href="#projeler" class="nav-link">Projeler</a></li>
+                    <li><a href="#kanallarim" class="nav-link">Kanallarım</a></li>
                     <li class="nav-dropdown">
                         <button type="button" class="nav-dropdown-toggle" aria-haspopup="true" aria-expanded="false">
                             Araçlar <i class="fa-solid fa-chevron-down"></i>
@@ -470,6 +471,63 @@
                 </div>
             </div>
         </section>
+        <!-- ===== KANALLARIM (YouTube) — BAŞLANGIÇ ===== -->
+        <section id="kanallarim" class="section channels">
+            <style>
+                #kanallarim .channels-intro { color: var(--text-secondary); max-width: 640px; margin: -8px 0 24px; }
+                #kanallarim .channel-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
+                #kanallarim .channel-card { display: flex; flex-direction: column; gap: 10px; padding: 22px 24px; background: var(--bg-card); border: 1px solid var(--border-color); border-left: 5px solid var(--accent); border-radius: 4px; color: var(--text-primary); text-decoration: none; box-shadow: var(--shadow-sm); transition: var(--transition); }
+                #kanallarim .channel-card:hover, #kanallarim .channel-card:focus-visible { border-color: var(--border-hover); border-left-color: var(--accent); box-shadow: var(--shadow-md); transform: translateY(-2px); }
+                #kanallarim .channel-top { display: flex; align-items: center; justify-content: space-between; }
+                #kanallarim .channel-icon { font-size: 1.5rem; color: var(--primary); }
+                #kanallarim .channel-lang { font-size: 0.7rem; font-weight: 800; letter-spacing: 0.08em; padding: 2px 8px; border-radius: 3px; background: var(--bg-tag); color: var(--text-secondary); }
+                #kanallarim .channel-name { font-size: 1.1rem; font-weight: 700; margin: 0; }
+                #kanallarim .channel-desc { color: var(--text-secondary); font-size: 0.95rem; margin: 0; }
+                #kanallarim .channel-cta { margin-top: auto; color: var(--primary); font-weight: 600; font-size: 0.9rem; }
+            </style>
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-badge">YouTube</span>
+                    <h2 class="section-title">Kanallarım</h2>
+                    <div class="title-bar"></div>
+                </div>
+                <p class="channels-intro">Gündelik şeylerin ardındaki bilimi ve mühendisliği kısa videolarla anlattığım kanallar.</p>
+
+                <div class="channel-grid">
+                    <a class="channel-card" href="https://www.youtube.com/@baretlimerak" target="_blank" rel="noopener noreferrer">
+                        <div class="channel-top">
+                            <i class="fa-solid fa-helmet-safety channel-icon"></i>
+                            <span class="channel-lang">TR</span>
+                        </div>
+                        <h3 class="channel-name">Baretli Merak</h3>
+                        <p class="channel-desc">Merak ettiğin şeylerin arkasındaki bilim ve mühendislik, Türkçe kısa videolarla.</p>
+                        <span class="channel-cta"><i class="fa-brands fa-youtube"></i> YouTube'da izle</span>
+                    </a>
+
+                    <a class="channel-card" href="https://www.youtube.com/@CuriousHardhat" target="_blank" rel="noopener noreferrer">
+                        <div class="channel-top">
+                            <i class="fa-solid fa-helmet-safety channel-icon"></i>
+                            <span class="channel-lang">EN</span>
+                        </div>
+                        <h3 class="channel-name">Curious Hardhat</h3>
+                        <p class="channel-desc">Aynı merak, İngilizce: bilim ve mühendislik soruları kısa videolarla.</p>
+                        <span class="channel-cta"><i class="fa-brands fa-youtube"></i> YouTube'da izle</span>
+                    </a>
+
+                    <a class="channel-card" href="https://www.youtube.com/@MasterDoohickey" target="_blank" rel="noopener noreferrer">
+                        <div class="channel-top">
+                            <i class="fa-solid fa-screwdriver-wrench channel-icon"></i>
+                            <span class="channel-lang">EN</span>
+                        </div>
+                        <h3 class="channel-name">Master Doohickey</h3>
+                        <p class="channel-desc">Sıradan ürünler nasıl yapılır, içinde ne var: fabrikaların gizli mühendisliği.</p>
+                        <span class="channel-cta"><i class="fa-brands fa-youtube"></i> YouTube'da izle</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+        <!-- ===== KANALLARIM (YouTube) — BİTİŞ ===== -->
+
         <!-- Eski, tekrarlanan proje kartları kaldırıldı. -->
         <!--
                         <h3 class="project-title">Test Masası Aparat Doğrulama</h3>
